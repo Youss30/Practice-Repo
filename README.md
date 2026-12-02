@@ -1,2 +1,1 @@
-# Practice-Repo
-Youssef Sanie
+Hello from GitHub
